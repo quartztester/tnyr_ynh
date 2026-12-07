@@ -52,6 +52,8 @@ yunohost service add "$app" --description="Privacy-first URL shortener" --log="/
 #=================================================
 ynh_script_progression "Starting $app's systemd service..."
 
+mkdir -p "/var/log/$app"
+chown "$app:www-data" "/var/log/$app"
 ynh_systemctl --service="$app" --action="start"
 ynh_systemctl --service="nginx" --action="reload"
 
