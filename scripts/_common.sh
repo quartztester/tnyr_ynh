@@ -22,8 +22,6 @@ render_public_url() {
 }
 
 build_frontend() {
-    ynh_nodejs_install
-
     pushd "$install_dir/frontend"
     npm ci --no-audit --no-fund
     npm run build
