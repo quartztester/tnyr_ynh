@@ -1,0 +1,59 @@
+#:schema https://raw.githubusercontent.com/YunoHost/apps/main/schemas/manifest.v2.schema.json
+
+packaging_format = 2
+
+id = "tnyr"
+name = "Tnyr.me"
+description.en = "Privacy-first URL shortener with client-side encryption"
+description.fr = "Raccourcisseur d'URL respectueux de la vie privée, chiffré côté client"
+
+version = "2026.08.07~ynh1"
+
+maintainers = ["Sevi-py"]
+
+[upstream]
+license = "MIT"
+website = "https://tnyr.me"
+admindoc = "https://github.com/Sevi-py/tnyr.me#self-hosting-and-development"
+code = "https://github.com/Sevi-py/tnyr.me"
+
+[integration]
+yunohost = ">= 12.1.17"
+helpers_version = "2.1"
+architectures = "all"
+multi_instance = true
+ldap = "not_relevant"
+sso = "not_relevant"
+disk = "100M"
+ram.build = "500M"
+ram.runtime = "100M"
+
+[install]
+    [install.domain]
+    # this is a generic question - ask strings are automatically handled by YunoHost's core
+    type = "domain"
+
+    [install.init_main_permission]
+    # this is a generic question - ask strings are automatically handled by YunoHost's core
+    # This won't be saved as setting and will instead be used to initialize the SSOwat permission
+    type = "group"
+    default = "visitors"
+
+[resources]
+    [resources.sources.main]
+    url = "https://github.com/Sevi-py/tnyr.me/archive/d3d4d83a82e0bd59719b1dbe26f85f96cf2ac2f8.tar.gz"
+    sha256 = "9fb226e0d6753373ec8483f927a1a8e81b0ff75f9d90ec7ef00b1ae14bb3cf26"
+
+    [resources.system_user]
+
+    [resources.install_dir]
+
+    [resources.data_dir]
+
+    [resources.permissions]
+    main.url = "/"
+
+    [resources.ports]
+
+    [resources.apt]
+    packages = "python3-venv"

@@ -1,0 +1,1 @@
+Tnyr.me is a privacy-first URL shortener: links look like `https://your.domain/#<id>` and the target URL is encrypted/decrypted entirely in the browser. The server only stores a random storage key and the ciphertext, so it cannot view the stored links. There is no tracking, no cookies and no account.

@@ -1,0 +1,1 @@
+Tnyr.me est un raccourcisseur d'URL respectueux de la vie privée : les liens ressemblent à `https://votre.domaine/#<id>` et l'URL cible est chiffrée/déchiffrée entièrement dans le navigateur. Le serveur ne stocke qu'une clé de stockage aléatoire et le texte chiffré ; il ne peut donc pas consulter les liens enregistrés. Aucun suivi, aucun cookie, aucun compte.
